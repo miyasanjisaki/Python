@@ -34,7 +34,7 @@ def compute_metrics(eval_pred):
 trainer = Trainer(    #作用：封装训练逻辑
     model=model,  #调用模型
     args=args,
-    train_dataset=tokenized_dataset["train"].select(range(2000)),  #训练数据
+    train_dataset=tokenized_dataset["train"].select(range(3000)),  #训练数据
     eval_dataset = tokenized_dataset["test"].select(range(1000)),   #测试数据
     compute_metrics=compute_metrics,   #验证时用的指标
 )
