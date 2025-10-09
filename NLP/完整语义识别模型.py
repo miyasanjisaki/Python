@@ -34,7 +34,7 @@ training_args = TrainingArguments(
     per_device_train_batch_size = 16,
     per_device_eval_batch_size = 8,
     num_train_epochs=5,
-    save_strategy = "epoch",
+    save_strategy="epoch",
     save_total_limit = 1,
     logging_steps=100,
 )
